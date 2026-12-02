@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-02 - Titan Chasm Escape](https://shorts.zoskycube.com/pixelPower/shorts/4TmTchzYWBiEynx4xFZ0/banner.png)](https://zoskycube.com/pixelPower/session?id=4TmTchzYWBiEynx4xFZ0)
 [![2026-11-30 - Teen's Jetpack Escape from the Warship](https://shorts.zoskycube.com/pixelPower/shorts/PpRUiFgyykGM8henYCml/banner.png)](https://zoskycube.com/pixelPower/session?id=PpRUiFgyykGM8henYCml)
 [![2026-11-29 - Braid's Bunker: Oarfish Unleashed](https://shorts.zoskycube.com/pixelPower/shorts/xx3AxTuTt2GJfMfdCpfk/banner.png)](https://zoskycube.com/pixelPower/session?id=xx3AxTuTt2GJfMfdCpfk)
 [![2026-11-28 - Junkyard Renegade's Alloy Ascent](https://shorts.zoskycube.com/pixelPower/shorts/tGzUeV6BnSW6qPQZ1cqy/banner.png)](https://zoskycube.com/pixelPower/session?id=tGzUeV6BnSW6qPQZ1cqy)
