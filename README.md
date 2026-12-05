@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-05 - Rebellion at the Throne](https://shorts.zoskycube.com/pixelPower/shorts/33zvWyCHDN1dBAIbch4K/banner.png)](https://zoskycube.com/pixelPower/session?id=33zvWyCHDN1dBAIbch4K)
 [![2026-12-04 - The Market Escape](https://shorts.zoskycube.com/pixelPower/shorts/PNirsSz3kicpBHBTNObw/banner.png)](https://zoskycube.com/pixelPower/session?id=PNirsSz3kicpBHBTNObw)
 [![2026-12-03 - Neon Fortress Fall](https://shorts.zoskycube.com/pixelPower/shorts/Tu3lRSjETmy7mVIey9yz/banner.png)](https://zoskycube.com/pixelPower/session?id=Tu3lRSjETmy7mVIey9yz)
 [![2026-12-02 - Titan Chasm Escape](https://shorts.zoskycube.com/pixelPower/shorts/4TmTchzYWBiEynx4xFZ0/banner.png)](https://zoskycube.com/pixelPower/session?id=4TmTchzYWBiEynx4xFZ0)
