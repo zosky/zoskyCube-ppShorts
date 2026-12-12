@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-12 - Neon Mechanics Repair The Frozen Cyberpunk City](https://shorts.zoskycube.com/pixelPower/shorts/fX9SuANZ5te0QnYu9mFf/banner.png)](https://zoskycube.com/pixelPower/session?id=fX9SuANZ5te0QnYu9mFf)
 [![2026-12-11 - The Kingdom Deliveries](https://shorts.zoskycube.com/pixelPower/shorts/OYC7a5XzQMeEoQyplwhB/banner.png)](https://zoskycube.com/pixelPower/session?id=OYC7a5XzQMeEoQyplwhB)
 [![2026-12-10 - Clockmaker Defies The Orbital Prison](https://shorts.zoskycube.com/pixelPower/shorts/Qvc6cpmPvHUTABIwynVl/banner.png)](https://zoskycube.com/pixelPower/session?id=Qvc6cpmPvHUTABIwynVl)
 [![2026-12-05 - Rebellion at the Throne](https://shorts.zoskycube.com/pixelPower/shorts/33zvWyCHDN1dBAIbch4K/banner.png)](https://zoskycube.com/pixelPower/session?id=33zvWyCHDN1dBAIbch4K)
