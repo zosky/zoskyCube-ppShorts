@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-16 - Vaults of the Crimson Engine](https://shorts.zoskycube.com/pixelPower/shorts/c2DcWugutBGQnelYO1uk/banner.png)](https://zoskycube.com/pixelPower/session?id=c2DcWugutBGQnelYO1uk)
 [![2026-12-15 - The Outcast Mechanic](https://shorts.zoskycube.com/pixelPower/shorts/GP6Y0PcP88lPcCGGEXJT/banner.png)](https://zoskycube.com/pixelPower/session?id=GP6Y0PcP88lPcCGGEXJT)
 [![2026-12-14 - The Deep Sea Delivery Heist](https://shorts.zoskycube.com/pixelPower/shorts/vhDeSFfnl6ty1yFS6cDE/banner.png)](https://zoskycube.com/pixelPower/session?id=vhDeSFfnl6ty1yFS6cDE)
 [![2026-12-13 - The Archivist and the Chrome Lake](https://shorts.zoskycube.com/pixelPower/shorts/mJKeXbf6YlbPCHbDZgxS/banner.png)](https://zoskycube.com/pixelPower/session?id=mJKeXbf6YlbPCHbDZgxS)
