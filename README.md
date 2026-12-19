@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-19 - Shadows of the Burning Valley](https://shorts.zoskycube.com/pixelPower/shorts/gQNKWkXlPz2yhYMTNfrK/banner.png)](https://zoskycube.com/pixelPower/session?id=gQNKWkXlPz2yhYMTNfrK)
 [![2026-12-18 - Empire of Drills and the Oracle Flare](https://shorts.zoskycube.com/pixelPower/shorts/cNEQnIazTVGVEY3b4o5w/banner.png)](https://zoskycube.com/pixelPower/session?id=cNEQnIazTVGVEY3b4o5w)
 [![2026-12-17 - Frozen Planet Seaport Factory Escape](https://shorts.zoskycube.com/pixelPower/shorts/AxbXx41pfNkwf2B8vAa1/banner.png)](https://zoskycube.com/pixelPower/session?id=AxbXx41pfNkwf2B8vAa1)
 [![2026-12-16 - Vaults of the Crimson Engine](https://shorts.zoskycube.com/pixelPower/shorts/c2DcWugutBGQnelYO1uk/banner.png)](https://zoskycube.com/pixelPower/session?id=c2DcWugutBGQnelYO1uk)
