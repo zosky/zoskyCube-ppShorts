@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-23 - Voltage Rails and Electric Doom](https://shorts.zoskycube.com/pixelPower/shorts/twU3iZXUPbimkZ1aDWps/banner.png)](https://zoskycube.com/pixelPower/session?id=twU3iZXUPbimkZ1aDWps)
 [![2026-12-22 - Cyborg Mechanic Launches Ark](https://shorts.zoskycube.com/pixelPower/shorts/5kzbmPMSBCYpauGDyml3/banner.png)](https://zoskycube.com/pixelPower/session?id=5kzbmPMSBCYpauGDyml3)
 [![2026-12-21 - Frozen Sanctum and the Dragon](https://shorts.zoskycube.com/pixelPower/shorts/Lq05goZFs3DLbKb6EIS0/banner.png)](https://zoskycube.com/pixelPower/session?id=Lq05goZFs3DLbKb6EIS0)
 [![2026-12-20 - Courier and the Port Flame](https://shorts.zoskycube.com/pixelPower/shorts/eeQfZq7hJeHa3kv7CjZ9/banner.png)](https://zoskycube.com/pixelPower/session?id=eeQfZq7hJeHa3kv7CjZ9)
