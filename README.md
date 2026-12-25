@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-25 - The Last Glacier Archive](https://shorts.zoskycube.com/pixelPower/shorts/eVhgvSxqQaQbGF2kdnpj/banner.png)](https://zoskycube.com/pixelPower/session?id=eVhgvSxqQaQbGF2kdnpj)
 [![2026-12-24 - The Botanist and the Mechanical Panther](https://shorts.zoskycube.com/pixelPower/shorts/1rHWDrfG6pQhCQNaLxL1/banner.png)](https://zoskycube.com/pixelPower/session?id=1rHWDrfG6pQhCQNaLxL1)
 [![2026-12-23 - Voltage Rails and Electric Doom](https://shorts.zoskycube.com/pixelPower/shorts/twU3iZXUPbimkZ1aDWps/banner.png)](https://zoskycube.com/pixelPower/session?id=twU3iZXUPbimkZ1aDWps)
 [![2026-12-22 - Cyborg Mechanic Launches Ark](https://shorts.zoskycube.com/pixelPower/shorts/5kzbmPMSBCYpauGDyml3/banner.png)](https://zoskycube.com/pixelPower/session?id=5kzbmPMSBCYpauGDyml3)
