@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-28 - Neon Ledge Uprising](https://shorts.zoskycube.com/pixelPower/shorts/yPeqAiqVd3uOVg2MB6aQ/banner.png)](https://zoskycube.com/pixelPower/session?id=yPeqAiqVd3uOVg2MB6aQ)
 [![2026-12-27 - Clockwork Tinkerer Battles the Inky Void](https://shorts.zoskycube.com/pixelPower/shorts/y8sZ9nI8ebC5UOfnRRBM/banner.png)](https://zoskycube.com/pixelPower/session?id=y8sZ9nI8ebC5UOfnRRBM)
 [![2026-12-26 - The Cartographer Vault](https://shorts.zoskycube.com/pixelPower/shorts/MDvXg8ZTvByX61jjZFIA/banner.png)](https://zoskycube.com/pixelPower/session?id=MDvXg8ZTvByX61jjZFIA)
 [![2026-12-25 - The Last Glacier Archive](https://shorts.zoskycube.com/pixelPower/shorts/eVhgvSxqQaQbGF2kdnpj/banner.png)](https://zoskycube.com/pixelPower/session?id=eVhgvSxqQaQbGF2kdnpj)
