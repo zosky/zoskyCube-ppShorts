@@ -1,6 +1,7 @@
 # zoskyCube-ppShorts
 Archive storage for [zoskyCube PixelPower short](https://zoskycube.com/pixelPower/), served with GitHub Pages (you should really go to [zoskycube.com/pixelPower/](https://zoskycube.com/pixelPower/))
 
+[![2026-12-31 - The Rusted Tanker Portal](https://shorts.zoskycube.com/pixelPower/shorts/J1CemdmVVKZKnUP0vBsT/banner.png)](https://zoskycube.com/pixelPower/session?id=J1CemdmVVKZKnUP0vBsT)
 [![2026-12-30 - Scavenger Defeats the Mechanical Beast](https://shorts.zoskycube.com/pixelPower/shorts/EknTBsvsdH3tScQZtK60/banner.png)](https://zoskycube.com/pixelPower/session?id=EknTBsvsdH3tScQZtK60)
 [![2026-12-29 - The Last Warlord Falls](https://shorts.zoskycube.com/pixelPower/shorts/7CmX81ckVwfJva5DCbp0/banner.png)](https://zoskycube.com/pixelPower/session?id=7CmX81ckVwfJva5DCbp0)
 [![2026-12-28 - Neon Ledge Uprising](https://shorts.zoskycube.com/pixelPower/shorts/yPeqAiqVd3uOVg2MB6aQ/banner.png)](https://zoskycube.com/pixelPower/session?id=yPeqAiqVd3uOVg2MB6aQ)
